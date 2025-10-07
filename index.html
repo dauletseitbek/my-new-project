@@ -1,13 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мой новый проект</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Восточно-Казахстанский областной архитектурно-этнографический и природно-ландшафтный музей-заповедник</title>
+  <meta name="description" content="Сохранение, исследование и популяризация культурного и природного наследия региона.">
+  <meta name="keywords" content="музей, Восточный Казахстан, этнография, архитектура, музеи Казахстана">
+  <meta name="author" content="ВКОЕМ">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <h1>Привет, это мой новый сайт!</h1>
-  <p>Создан на Mac и загружен через GitHub Pages 🚀</p>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">ВКОЕМ</a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="home">Главная</a>
+        <a href="about.html" data-i18n="about">О музее</a>
+        <a href="exhibitions.html" data-i18n="exhibitions">Выставки</a>
+        <a href="events.html" data-i18n="events">События</a>
+        <a href="visit.html" data-i18n="visit">Посещение</a>
+        <a href="contact.html" data-i18n="contact">Контакты</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:0.6rem">
+        <button id="lang-kk" class="lang-switch">Қазақша</button>
+        <button id="lang-ru" class="lang-switch">Русский</button>
+        <button class="nav-toggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+    <div class="container hero">
+      <div>
+        <h1 data-i18n="hero_title">Восточно‑Казахстанский областной музей‑заповедник</h1>
+        <p data-i18n="hero_desc">Сохранение, исследование и популяризация культурного и природного наследия региона.</p>
+        <a class="btn" href="visit.html" data-i18n="plan_visit">Планировать визит</a>
+      </div>
+      <div>
+        <img src="assets/images/photo1.svg" alt="hero image" style="width:100%;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6)">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="features">
+  <div class="feature card">
+    <h3 data-i18n="mission_title">Миссия</h3>
+    <p data-i18n="mission_text">Собирать, хранить и исследовать экспонаты, а также делать наследие доступным через выставки и образовательные программы.</p>
+  </div>
+  <div class="feature card">
+    <h3 data-i18n="current_exhibitions">Выставки</h3>
+    <p data-i18n="collections">Коллекции: Археология, Этнография, Архитектура, Природа.</p>
+  </div>
+  <div class="feature card">
+    <h3>Посетителям</h3>
+    <p data-i18n="open_hours">Часы работы...</p>
+  </div>
+</section>
+
+<section class="content card">
+  <h2 data-i18n="news_title">Новости</h2>
+  <div class="news-grid">
+    <article class="news-item"><img src="assets/images/photo2.svg" alt="" style="width:140px;height:90px;object-fit:cover;border-radius:6px"><div><h4>Новая выставка: Традиции региона</h4><p>Открытие этнографической экспозиции.</p></div></article>
+    <article class="news-item"><img src="assets/images/photo3.svg" alt="" style="width:140px;height:90px;object-fit:cover;border-radius:6px"><div><h4>День открытых дверей</h4><p>Бесплатный вход в последний уикенд месяца.</p></div></article>
+  </div>
+</section>
+
+<section class="gallery card">
+  <h2>Галерея</h2>
+  <div class="gallery-grid">
+    <img src="assets/images/photo4.svg" alt="g1">
+    <img src="assets/images/photo5.svg" alt="g2">
+    <img src="assets/images/photo6.svg" alt="g3">
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container inner">
+      <div>
+        <strong>ВКОЕМ</strong>
+        <p data-i18n="address">Адрес: г. Усть‑Каменогорск, Казахстан</p>
+        <p data-i18n="phone">Телефон: +7 (XXX) XXX‑XX‑XX</p>
+      </div>
+      <nav>
+        <a href="privacy.html" data-i18n="privacy">Политика</a> · <a href="contact.html" data-i18n="contact">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
